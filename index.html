@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Umut Gök</title>
+<meta name="claude:search" content="Personal portfolio and online CV of Umut Gök, a final-year business student working in finance. Sections cover about me, experience, projects, skills, CV and contact. An editorial black-and-white page with a full-screen dark opening, where 144 rose and blue 3D blocks rearrange into a new shape for each section as you scroll, plus a small break-even pricing calculator and a separate detail page for each project.">
+<meta name="description" content="Umut Gök, final-year Business Administration student working in treasury and finance. Experience, projects, skills and CV.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--night:#0b0709;
+--paper:light-dark(#fff,#171114);--ink:light-dark(#0b0709,#f7eff1);--soft:light-dark(#6b6165,#b3a5aa);
+--line:light-dark(#dcd6d8,#3a2f34);--tile:light-dark(#f4f1f2,#221a1e);--blue:light-dark(#2f49e0,#a3b1ff);
+--b1:#c2265a;--b2:#ffb3bf;--b3:#4a63ff;--sheet:#fff;--g:max(2.4vw,16px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.5 "Inter Tight",system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0;font-weight:500}
+p,li,span{font-weight:400}ul{list-style:none}
+h1{font-size:clamp(46px,8.2vw,132px);line-height:.94;letter-spacing:-.05em;max-width:11ch}
+h2{font-size:clamp(38px,5vw,76px);line-height:1;letter-spacing:-.05em}
+h3{font-size:clamp(22px,2.3vw,32px);line-height:1.15;letter-spacing:-.035em}
+p{max-width:62ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid #7f92ff;outline-offset:3px}
+.soft{color:var(--soft)}[hidden]{display:none!important}
+.lede{font-size:clamp(21px,2.3vw,33px);line-height:1.28;letter-spacing:-.03em;max-width:34ch}
+
+header{position:sticky;top:0;z-index:5;background:var(--night);color:#fff;display:flex;align-items:center;gap:24px;padding:0 var(--g);height:60px}
+header>a{flex:none;font-size:24px;font-weight:500;letter-spacing:-.04em;text-decoration:none}
+nav{display:flex;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:0 13px;line-height:44px;font-size:15px;text-decoration:none;color:#c9bcc0}
+nav a:hover,nav a[aria-current]{color:#fff}
+nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--b2);text-decoration-thickness:2px}
+
+#scene{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+.band{background:var(--paper);padding:clamp(48px,7vw,104px) var(--g)}
+.head{background:var(--paper);padding:clamp(56px,8vw,120px) var(--g) clamp(20px,2.4vw,36px);display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px}
+.win{height:78svh;display:flex;align-items:end;padding:20px var(--g);color:#fff}
+.win p{font-size:15px;color:#e8dade}
+
+#top{min-height:calc(100svh - 60px);display:flex;flex-direction:column;justify-content:end;gap:22px;padding:40px var(--g) 28px;color:#fff;background:linear-gradient(#0b070900 45%,#0b0709d9 88%),linear-gradient(90deg,#0b0709b8,#0b070900 55%)}
+#top .foot{border-top:1px solid #ffffff59;padding-top:18px;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px 32px}
+#top .foot p{font-size:18px;line-height:1.35;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid currentColor;border-radius:0;background:none;color:inherit;font-family:inherit;font-weight:500;font-size:16px;line-height:1;letter-spacing:-.01em;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.dark .btn.main{background:#fff;border-color:#fff;color:#0b0709}
+
+.tick{background:var(--paper);padding-top:clamp(40px,5vw,72px);overflow:hidden}
+.tick>div{display:flex;width:max-content}
+.tick ul{display:flex;flex:none}
+.tick li{background:var(--tile);margin-right:14px;padding:24px 44px;font-size:clamp(20px,2vw,28px);font-weight:500;letter-spacing:-.03em;white-space:nowrap}
+
+.two{display:grid;gap:28px}
+figure{margin:0}
+.me img{display:block;width:100%;height:auto;background:var(--tile)}
+.me figcaption{margin-top:10px;font-size:15px}
+.say{display:grid;gap:28px;align-content:start}
+.role{border-top:1px solid var(--line);padding:20px 0 36px;display:grid;gap:18px}
+.role header,.row{all:unset}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px}
+.top i{flex:1;height:1px;background:var(--line);min-width:24px}
+.top span{font-size:clamp(18px,1.9vw,26px);letter-spacing:-.03em}
+.top small{font-size:15px;color:var(--soft)}
+.dots{display:grid;gap:10px 32px}
+.dots li{border-left:2px solid var(--b1);padding-left:14px;max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.figs div{background:var(--tile);padding:16px;min-height:150px;display:flex;flex-direction:column-reverse;justify-content:space-between;gap:20px}
+.figs dt{color:var(--soft);font-size:15px;line-height:1.3}
+.figs dd{font-size:clamp(28px,4vw,60px);font-weight:500;letter-spacing:-.05em;line-height:1;white-space:nowrap}
+
+.list li{border-top:1px solid var(--line);padding:20px 0;display:grid;gap:6px 32px}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list span{color:var(--soft)}
+
+.cards{display:grid;gap:28px 10px;margin-top:clamp(40px,6vw,88px)}
+.card{display:grid;gap:14px;align-content:start;perspective:1200px}
+.art{display:block;width:100%;height:auto;background:var(--night);transition:transform .25s ease-out}
+
+.calc{background:var(--tile);padding:clamp(18px,2.4vw,32px);display:grid;gap:16px}
+.calc label{display:grid;grid-template-columns:1fr auto;gap:2px 12px;font-size:16px}
+.calc output{font-weight:600}
+input[type=range]{grid-column:1/-1;width:100%;height:44px;margin:0;accent-color:var(--blue);cursor:pointer}
+#ans{font-size:clamp(44px,5.4vw,80px);font-weight:500;letter-spacing:-.05em;line-height:1;margin-bottom:6px}
+
+.persp{perspective:1400px;max-width:860px;margin:32px auto 0}
+.sheet{background:var(--sheet);color:#1a1114;padding:clamp(20px,4vw,52px);font-size:15px;line-height:1.5;letter-spacing:0;box-shadow:0 40px 80px -40px #0b0709b3,0 0 0 1px #0b070914;transition:transform .25s ease-out;display:grid;gap:18px}
+.sheet h3{font-size:34px}.sheet h4{margin:0 0 6px;font-size:16px;font-weight:600;color:#a51c48;border-bottom:1px solid #e3d9dc;padding-bottom:4px}
+.sheet strong{font-weight:600}
+.sheet .r{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;margin-top:8px}
+.sheet .r span{color:#6b5a60}.sheet p,.sheet .dots li{max-width:none}
+.sheet .dots{gap:4px}
+
+.cover{min-height:min(70svh,620px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:12px var(--g) 28px;color:#fff;background:linear-gradient(#0b070900 45%,#0b0709b8 95%),linear-gradient(90deg,#0b0709b8,#0b070900 55%)}
+.cover>a{align-self:start;line-height:44px}
+.cover h1{font-size:clamp(40px,6.4vw,100px);max-width:14ch;outline:none}
+.cover p{margin-top:16px;font-size:18px;color:#e8dade}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:clamp(32px,4vw,56px) 0}
+.facts div{background:var(--tile);padding:16px}
+.facts dt{color:var(--soft);font-size:15px}
+.facts dd{font-size:clamp(20px,2vw,28px);font-weight:500;letter-spacing:-.03em;line-height:1.2;margin-top:4px}
+.part{border-top:1px solid var(--line);padding:24px 0 clamp(36px,4.5vw,64px);display:grid;gap:16px 32px}
+.part h2{font-size:clamp(24px,2.5vw,36px);line-height:1.1;letter-spacing:-.04em}
+.part>div{display:grid;gap:16px;align-content:start}
+.part h3{font-size:19px;letter-spacing:-.02em}
+.part .facts{margin:0}
+.cost{display:grid;gap:6px;margin-top:8px}
+.bar{display:grid;grid-template-columns:84px 1fr 44px;gap:12px;align-items:center;font-size:15px}
+.bar i{height:20px;width:var(--w);background:var(--b1)}.bar i.down{background:var(--b3)}
+.bar b{font-weight:600;text-align:right}
+.steps{margin:0;padding-left:1.3em;display:grid;gap:10px}
+.files a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--line);font-size:19px}
+.next{border-top:1px solid var(--line);padding-top:24px;display:grid;gap:6px;justify-items:start}
+.next a{font-size:clamp(26px,4vw,60px);font-weight:500;letter-spacing:-.045em;line-height:1.1}
+
+footer{background:var(--night);color:#fff;padding:clamp(40px,6vw,88px) var(--g) 12px;display:grid;gap:clamp(40px,6vw,88px);overflow:hidden}
+.big{font-size:clamp(25px,4.6vw,72px);font-weight:500;letter-spacing:-.045em;line-height:1.1;overflow-wrap:anywhere}
+.ways{display:grid;gap:20px;justify-items:start}
+.ways p{color:#cfc2c6}
+.name{font-size:23.2vw;line-height:.86;letter-spacing:-.065em;font-weight:500;white-space:nowrap;max-width:none;margin-left:-.05em;padding-bottom:.08em}
+.end{color:#b3a5aa;font-size:15px}
+
+@media(min-width:760px){
+ .two{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px var(--g)}
+ .me{grid-template-columns:5fr 7fr}
+ .list li{grid-template-columns:repeat(2,minmax(0,1fr));align-items:baseline}
+ .role .dots{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .figs{grid-template-columns:repeat(4,minmax(0,1fr))}.figs div{min-height:210px}
+ .part{grid-template-columns:5fr 7fr}
+ .facts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ways{grid-template-columns:1fr auto;align-items:end}
+}
+@media(prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ .tick>div{animation:run 34s linear infinite}.tick:hover>div{animation-play-state:paused}
+ @keyframes run{to{transform:translateX(-50%)}}
+ @supports(animation-timeline:view()){
+  .fold>*{animation:fold linear both;animation-timeline:view();animation-range:entry 0% entry 70%;transform-origin:50% 0}
+  .name{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 100%;transform-origin:50% 100%}
+  @keyframes fold{from{transform:perspective(1100px) rotateX(-30deg) translateY(50px)}to{transform:none}}
+  @keyframes rise{from{transform:perspective(900px) rotateX(50deg)}to{transform:none}}
+ }
+}
+@media(prefers-reduced-motion:reduce){.btn,.sheet,.art{transition:none}.tick>div{width:auto}.tick ul{flex-wrap:wrap;gap:10px 0;padding:0 var(--g)}.tick ul+ul{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <a href="#top">Umut Gök</a>
+ <nav aria-label="Sections">
+  <a href="#about">About me</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#cv">CV</a><a href="#contact">Contact me</a>
+ </nav>
+</header>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<main id="home">
+<section id="top" class="dark">
+ <h1>Umut Gök, finance and business</h1>
+ <div class="foot">
+  <p>Final-year Business Administration student, working part-time in finance at Göltaş Çimento. Graduating June 2027.</p>
+  <div class="btns"><a class="btn main" href="#cv">View my CV</a><a class="btn" href="#contact">Contact me</a></div>
+ </div>
+</section>
+
+<div class="tick"><div><ul aria-label="Tools I use"><li>SAP S/4HANA</li><li>Excel</li><li>PowerPoint</li><li>Microsoft Project</li><li>ChatGPT</li><li>Claude</li></ul><ul aria-hidden="true"><li>SAP S/4HANA</li><li>Excel</li><li>PowerPoint</li><li>Microsoft Project</li><li>ChatGPT</li><li>Claude</li></ul><ul aria-hidden="true"><li>SAP S/4HANA</li><li>Excel</li><li>PowerPoint</li><li>Microsoft Project</li><li>ChatGPT</li><li>Claude</li></ul><ul aria-hidden="true"><li>SAP S/4HANA</li><li>Excel</li><li>PowerPoint</li><li>Microsoft Project</li><li>ChatGPT</li><li>Claude</li></ul></div></div>
+
+<section id="about">
+ <div class="head"><h2>About me</h2><p class="soft">Isparta, Türkiye</p></div>
+ <div class="win"><p>Two cities, Isparta and Poznań, and the route between them</p></div>
+ <div class="band fold">
+  <div class="two me">
+   <figure><img src="portrait.jpg" width="860" height="1075" alt="Umut Gök in a black suit and tie, wearing an event badge, in front of a blue screen"><figcaption class="soft">At the CFA Institute Research Challenge</figcaption></figure>
+   <div class="say">
+   <p class="lede">My interest in finance started behind a bar.</p>
+   <div style="display:grid;gap:16px">
+    <p>Managing inventory, negotiating with suppliers and making pricing decisions taught me how everyday business decisions affect profitability.</p>
+    <p>Today, I’m a final-year Business Administration student at Süleyman Demirel University, studying in English and expecting to graduate in June 2027. Alongside my studies, I work in finance at Göltaş Çimento, gaining hands-on experience in treasury operations and financial processes.</p>
+    <p>My Erasmus+ experience in Poznań broadened my international perspective and strengthened my ability to adapt to different environments.</p>
+    <p>I’m particularly interested in commercial finance, financial analysis and the practical use of AI in business. My goal is to combine operational experience with analytical thinking to help businesses make better financial decisions.</p>
+   </div>
+   </div>
+  </div>
+  <ul class="list" style="margin-top:clamp(40px,5vw,72px)">
+   <li><h3>Süleyman Demirel University</h3><span>B.Sc. in Business Administration (English), GPA 3.39/4.00. Isparta, Türkiye, 2022 to June 2027 (expected).</span></li>
+   <li><h3>Poznań University of Technology</h3><span>Erasmus+ exchange in Engineering Management, GPA 3.50/4.00. Poznań, Poland, March to July 2026.</span></li>
+   <li><h3>SDU Business Club</h3><span>Co-founder and Vice President, on a 20-member executive board.</span></li>
+   <li><h3>American football</h3><span>Five years on the team and three seasons played. We finished runner-up in the American Football Super League.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="head"><h2>Experience</h2><p class="soft">2022 to present</p></div>
+ <div class="win"><p>Four steps: barback, bartender, bar manager, finance</p></div>
+ <div class="band fold">
+  <div class="role">
+   <div class="top"><h3>Part-Time Finance Employee</h3><i></i><span>Göltaş Çimento A.Ş.</span><small>Nov 2026 to present</small></div>
+   <ul class="dots">
+    <li>Maintain Excel schedules for twice-weekly supplier payments and help prioritize requests for approval.</li>
+    <li>Record bank transactions, supplier payments and collections in SAP S/4HANA, and review vendor and general ledger balances with the finance team.</li>
+    <li>Support bank reconciliations and treasury operations: interbank transfers, interest, bank charges, cheques and promissory notes.</li>
+   </ul>
+  </div>
+  <div class="role">
+   <div class="top"><h3>Bar Manager</h3><i></i><span>Magi Beach Turizm A.Ş.</span><small>2022 to 2026, seasonal</small></div>
+   <p>Promoted from barback to bartender to bar manager in Bodrum. Managed high-volume bar operations generating ₺700K+ in daily peak-season revenue, with responsibility across team leadership, purchasing, inventory planning and service execution.</p>
+   <dl class="figs">
+    <div><dt>daily revenue in peak season</dt><dd>₺700K+</dd></div>
+    <div><dt>people led at most, across five bars</dt><dd>12</dd></div>
+    <div><dt>purchasing activity overseen (approx.)</dt><dd>₺2–3M</dd></div>
+    <div><dt>bartenders and barbacks trained</dt><dd>15+</dd></div>
+   </dl>
+   <ul class="dots">
+    <li>Led teams of up to 12 across three main bars and two pop-up bars during 1,000+ capacity events.</li>
+    <li>Oversaw approximately ₺2–3M in purchasing activity and conducted weekly inventory control across 70–80 SKUs.</li>
+    <li>Coordinated supplier relationships with Pernod Ricard, Diageo, Efes, Brown-Forman and Weitnauer, supporting discount and volume-incentive negotiations.</li>
+    <li>Trained and developed 15+ bartenders and barbacks through onboarding, product knowledge and service standards.</li>
+    <li>Contributed to menu development, cocktail costing and product-selection decisions, introducing 3+ new cocktails each season.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="head"><h2>Projects</h2><p class="soft">2025 to present</p></div>
+ <div class="win"><p>12 products in 4 channels, each split into 3 costs</p></div>
+ <div class="band">
+  <div class="two fold">
+   <div class="two" style="grid-template-columns:1fr;gap:16px;align-content:start">
+    <h3>AI-Assisted FMCG Project</h3>
+    <p class="soft">Pricing and profitability case study in Excel, in progress since December 2026</p>
+    <p class="lede">When costs rise, how far can a consumer goods company raise prices before lost volume wipes out the gain?</p>
+    <p>I’m co-developing an Excel model to answer that for 12 products across four sales channels, using synthetic sales data and three cost scenarios.</p>
+    <div class="btns"><a class="btn main" href="#fmcg-project">View project</a></div>
+   </div>
+  <div class="calc">
+   <p><strong>Try the break-even idea behind it</strong><br><span class="soft">Example numbers for one product. Move the sliders.</span></p>
+   <label for="cost">Unit cost as a share of price<output id="cost-o" for="cost"></output><input id="cost" type="range" min="30" max="85" value="60"></label>
+   <label for="infl">Cost increase<output id="infl-o" for="infl"></output><input id="infl" type="range" min="0" max="25" value="10"></label>
+   <label for="rise">Price increase<output id="rise-o" for="rise"></output><input id="rise" type="range" min="0" max="25" value="10"></label>
+   <div aria-live="polite"><div id="ans"></div><p id="why"></p></div>
+  </div>
+  </div>
+  <div class="cards">
+   <div class="card"><svg class="art" id="art-cfa" viewBox="0 0 600 420" role="img" aria-label="Blocks shrinking from left to right, ending in one tall blue block"></svg>
+    <h3>CFA Institute Research Challenge</h3><p class="soft">Türk Telekom, 2025 to 2026</p>
+    <p>In a three-person team, I analyzed financial statements and peer companies, and contributed to a discounted cash flow valuation in Excel and an investment presentation.</p><div class="btns"><a class="btn" href="#cfa-challenge">View project</a></div></div>
+   <div class="card"><svg class="art" id="art-str" viewBox="0 0 600 420" role="img" aria-label="Four blocks in a two-by-two matrix, one taller and blue"></svg>
+    <h3>International Strategy Workshop</h3><p class="soft">2026</p>
+    <p>Analyzed an international business strategy case using the Balanced Scorecard, BCG Matrix and SPACE Analysis.</p><div class="btns"><a class="btn" href="#strategy-workshop">View project</a></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="head"><h2>Skills</h2><p class="soft">Finance, software, people</p></div>
+ <div class="win"><p>Separate skills that fit into one block</p></div>
+ <div class="band fold">
+  <ul class="list">
+   <li><h3>Finance and accounting</h3><span>Bank reconciliation, supplier payments, treasury records, general ledger and vendor account review, financial statement analysis, DCF valuation</span></li>
+   <li><h3>Excel</h3><span>PivotTables, XLOOKUP, INDEX/MATCH, SUMIFS, Solver, dashboards</span></li>
+   <li><h3>Business software</h3><span>SAP S/4HANA, PowerPoint, Microsoft Project</span></li>
+   <li><h3>AI tools</h3><span>ChatGPT and Claude for financial research, document analysis and workflow support</span></li>
+   <li><h3>Commercial</h3><span>Team leadership, inventory tracking, purchasing, menu pricing, cost control</span></li>
+   <li><h3>Languages</h3><span>Turkish (native), English (B2)</span></li>
+  </ul>
+ </div>
+</section>
+
+<section id="cv">
+ <div class="head"><h2>CV</h2><div class="btns"><a class="btn main" id="pdf" href="Umut_Gok_CV.pdf" download hidden>Download PDF</a><button class="btn" id="copycv" type="button">Copy CV as text</button></div></div>
+ <div class="win"><p>One page, ten lines</p></div>
+ <div class="band fold">
+ <div class="persp"><div class="sheet" id="sheet">
+  <div><h3>Umut Gök</h3><p>Isparta, Türkiye | umutgok70@gmail.com | <a href="https://www.linkedin.com/in/umut-g%C3%B6k-068a89269/">LinkedIn</a></p></div>
+  <p>Final-year Business Administration student with hands-on experience in treasury operations, supplier payments and bank reconciliation. Interested in how pricing, purchasing and customer demand affect profitability in consumer goods.</p>
+  <div><h4>Education</h4>
+   <div class="r"><strong>Süleyman Demirel University</strong><span>2022 – Expected Jun 2027</span></div><p>B.Sc. in Business Administration (English), GPA 3.39/4.00</p>
+   <div class="r"><strong>Poznań University of Technology</strong><span>Mar 2026 – Jul 2026</span></div><p>Erasmus+ exchange in Engineering Management, GPA 3.50/4.00</p></div>
+  <div><h4>Experience</h4>
+   <div class="r"><strong>Göltaş Çimento A.Ş., Part-Time Finance Employee</strong><span>Nov 2026 – Present</span></div>
+   <ul class="dots"><li>Maintain Excel schedules for twice-weekly supplier payments and help prioritize requests for approval.</li><li>Record bank transactions, supplier payments and collections in SAP S/4HANA and review vendor and general ledger balances with the finance team.</li><li>Support bank reconciliations and treasury operations, including interbank transfers, interest, bank charges, cheques and promissory notes.</li></ul>
+   <div class="r"><strong>Magi Beach Turizm A.Ş., Bar Manager</strong><span>2022 – 2026, seasonal</span></div>
+   <ul class="dots"><li>Promoted from Barback and Bartender. Managed high-volume bar operations generating TRY 700K+ in daily peak-season revenue.</li><li>Led teams of up to 12 across three main bars and two pop-up bars during 1,000+ capacity events.</li><li>Oversaw approximately TRY 2–3 million in purchasing and weekly inventory control across 70–80 SKUs.</li><li>Coordinated supplier relationships with Pernod Ricard, Diageo, Efes, Brown-Forman and Weitnauer, supporting discount and volume-incentive negotiations.</li><li>Trained 15+ bartenders and barbacks through onboarding, product knowledge and service standards.</li><li>Contributed to menu development, cocktail costing and product selection, introducing 3+ new cocktails each season.</li></ul></div>
+  <div><h4>Selected projects</h4>
+   <div class="r"><strong>AI-Assisted FMCG Project, Excel case study</strong><span>Dec 2026 – Present</span></div><p>Co-developing an Excel pricing and profitability model using synthetic sales data for 12 products across four channels, to explore how price increases and cost inflation affect gross profit. Designed to compare three scenarios and estimate the maximum sales volume loss each product can absorb while preserving prior-year gross profit.</p>
+   <div class="r"><strong>CFA Institute Research Challenge, Türk Telekom</strong><span>2025 – 2026</span></div><p>Analyzed financial statements and peer companies in a three-person team. Contributed to an Excel discounted cash flow valuation and an investment presentation.</p></div>
+  <div><h4>Leadership and skills</h4>
+   <p><strong>SDU Business Club:</strong> Co-founder and Vice President, 20-member executive board.</p>
+   <p><strong>Tools:</strong> SAP S/4HANA, Excel (PivotTables, XLOOKUP, INDEX/MATCH, SUMIFS, Solver), PowerPoint.</p>
+   <p><strong>Languages:</strong> Turkish (native), English (B2).</p></div>
+ </div></div>
+
+ </div>
+</section>
+
+<section id="contact">
+ <div class="head"><h2>Contact me</h2><p class="soft">Graduating June 2027</p></div>
+ <div class="win"></div>
+</section>
+</main>
+
+<main id="detail" hidden>
+ <article id="fmcg-project" hidden>
+  <div class="cover dark"><a href="#projects">All projects</a><div><h1 tabindex="-1">AI-Assisted FMCG Project</h1><p>Pricing and profitability case study, in progress since December 2026</p></div></div>
+  <div class="band">
+   <p class="lede">When costs rise, how far can a consumer goods company raise prices before lost volume wipes out the gain?</p>
+   <dl class="facts"><div><dt>Status</dt><dd>In progress</dd></div><div><dt>Started</dt><dd>December 2026</dd></div><div><dt>Tool</dt><dd>Excel</dd></div><div><dt>Data</dt><dd>Synthetic</dd></div></dl>
+   <div class="part"><h2>The decision</h2><div><p>A fictional consumer goods company expects higher input costs in 2027. For each of 12 products it has to choose: raise the price, hold it, or take cost out. The target is to protect total 2026 gross profit.</p></div></div>
+   <div class="part"><h2>The data</h2><div><p>1,158 rows of synthetic monthly sales and cost data for 2025 and 2026, covering home care, personal care and foods across modern trade, traditional trade, discounters and e-commerce. The raw data contains deliberate errors, so it has to be cleaned and every correction logged.</p><p>Published Unilever growth figures are kept separately as a real-world reference on price and volume.</p></div></div>
+   <div class="part"><h2>Cost scenarios</h2><div><p>Assumed cost increases for 2027, compared with the 2026 average. These are case assumptions, not forecasts.</p><div class="cost"><h3>Materials</h3><div class="bar"><span>Upside</span><i style="--w:44%"></i><b>8%</b></div><div class="bar"><span>Base</span><i style="--w:67%"></i><b>12%</b></div><div class="bar"><span>Downside</span><i style="--w:100%" class=down></i><b>18%</b></div></div><div class="cost"><h3>Packaging</h3><div class="bar"><span>Upside</span><i style="--w:28%"></i><b>5%</b></div><div class="bar"><span>Base</span><i style="--w:44%"></i><b>8%</b></div><div class="bar"><span>Downside</span><i style="--w:67%" class=down></i><b>12%</b></div></div><div class="cost"><h3>Conversion</h3><div class="bar"><span>Upside</span><i style="--w:28%"></i><b>5%</b></div><div class="bar"><span>Base</span><i style="--w:33%"></i><b>6%</b></div><div class="bar"><span>Downside</span><i style="--w:50%" class=down></i><b>9%</b></div></div></div></div>
+   <div class="part"><h2>How customers react</h2><div><p>Volume lost for each 1% price increase, as assumed in the base case.</p><dl class="facts three"><div><dt>Personal care</dt><dd>1.8%</dd></div><div><dt>Home care</dt><dd>1.2%</dd></div><div><dt>Foods</dt><dd>0.9%</dd></div></dl></div></div>
+   <div class="part"><h2>The plan</h2><div><ol class="steps"><li>Clean the raw data and reconcile it to the original totals</li><li>Compare volume, price, unit cost and margin by product, 2025 against 2026</li><li>Build a simulator that switches between the three scenarios</li><li>Find the break-even price and the largest acceptable volume loss</li><li>Summarize the recommendation in a dashboard and a one-page report</li></ol></div></div>
+   <div class="part"><h2>Files</h2><div class="files" data-project="fmcg-project"></div></div>
+   <div class="next"><span class="soft">Next project</span><a href="#cfa-challenge">CFA Institute Research Challenge</a></div>
+  </div>
+ </article>
+ <article id="cfa-challenge" hidden>
+  <div class="cover dark"><a href="#projects">All projects</a><div><h1 tabindex="-1">CFA Institute Research Challenge</h1><p>Equity research on Türk Telekom, 2025 to 2026</p></div></div>
+  <div class="band">
+   <p class="lede">A student competition in which teams research a listed company, value it and present their investment case.</p>
+   <dl class="facts"><div><dt>Company</dt><dd>Türk Telekom</dd></div><div><dt>Period</dt><dd>2025 to 2026</dd></div><div><dt>Team</dt><dd>Three people</dd></div><div><dt>Tool</dt><dd>Excel</dd></div></dl>
+   <div class="part"><h2>The task</h2><div><p>Build a view on Türk Telekom from its financial statements, its peers and its expected cash flows, then turn that view into an investment presentation.</p></div></div>
+   <div class="part"><h2>What I did</h2><div><ul class="dots"><li>Analyzed the company’s financial statements.</li><li>Analyzed peer companies.</li><li>Contributed to the discounted cash flow valuation in Excel.</li><li>Contributed to the investment presentation.</li></ul></div></div>
+   <div class="part"><h2>The method</h2><div><p>A discounted cash flow valuation estimates what a company’s future cash is worth today. Cash further away counts for less, and a terminal value covers everything beyond the forecast years.</p><svg class="art" id="art-cfa2" viewBox="0 0 600 420" role="img" aria-label="Six rose blocks shrinking from left to right for discounted yearly cash flows, then one tall blue block for terminal value"></svg><p class="soft">Rose: yearly cash flows after discounting. Blue: terminal value. Illustration, not the actual figures.</p></div></div>
+   <div class="part"><h2>Files</h2><div class="files" data-project="cfa-challenge"></div></div>
+   <div class="next"><span class="soft">Next project</span><a href="#strategy-workshop">International Strategy Workshop</a></div>
+  </div>
+ </article>
+ <article id="strategy-workshop" hidden>
+  <div class="cover dark"><a href="#projects">All projects</a><div><h1 tabindex="-1">International Strategy Workshop</h1><p>Business strategy case, 2026</p></div></div>
+  <div class="band">
+   <p class="lede">One international business strategy case, analyzed through three strategy frameworks.</p>
+   <dl class="facts"><div><dt>Type</dt><dd>Case analysis</dd></div><div><dt>Period</dt><dd>2026</dd></div><div><dt>Frameworks</dt><dd>Three</dd></div></dl>
+   <div class="part"><h2>Balanced Scorecard</h2><div><p>Looks at performance from four sides: financial results, customers, internal processes, and learning and growth.</p></div></div>
+   <div class="part"><h2>BCG Matrix</h2><div><p>Sorts a portfolio by market growth and relative market share, to show which businesses to invest in and which to run for cash.</p><svg class="art" id="art-str2" viewBox="0 0 600 420" role="img" aria-label="Four blocks in a two-by-two matrix, one taller and blue"></svg></div></div>
+   <div class="part"><h2>SPACE Analysis</h2><div><p>Weighs a company’s financial and competitive position against its industry and environment, to suggest how aggressive or defensive its strategy should be.</p></div></div>
+   <div class="part"><h2>Files</h2><div class="files" data-project="strategy-workshop"></div></div>
+   <div class="next"><span class="soft">Next project</span><a href="#fmcg-project">AI-Assisted FMCG Project</a></div>
+  </div>
+ </article>
+</main>
+<footer class="dark">
+ <div class="ways">
+  <div><p>If you’re hiring in finance or consumer goods, I’d be glad to hear from you.</p><a class="big" href="mailto:umutgok70@gmail.com">umutgok70@gmail.com</a></div>
+  <div class="btns"><button class="btn main" id="copymail" type="button">Copy email</button><a class="btn" href="https://www.linkedin.com/in/umut-g%C3%B6k-068a89269/">LinkedIn</a></div>
+ </div>
+ <p class="name" aria-hidden="true">Umut Gök</p>
+ <p class="end">© 2026 Umut Gök. The rose blocks are a nod to Isparta, Türkiye’s city of roses.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id), root=document.documentElement;
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+
+/* ---------- Break-even calculator ---------- */
+const ids=['cost','infl','rise'];
+const calc=()=>{
+  const [c,i,r]=ids.map(k=>+$(k).value);
+  ids.forEach(k=>$(k+'-o').textContent=$(k).value+'%');
+  const before=100-c, after=100*(1+r/100)-c*(1+i/100);   // gross profit per unit, price = 100
+  const change=before/after-1;                            // volume change that keeps profit level
+  const n=(Math.abs(change)*100).toFixed(1)+'%';
+  if(after<=0){$('ans').textContent='No break-even';$('why').textContent='Each unit now sells at or below cost, so no volume can recover the profit.'}
+  else if(Math.abs(change)<.0005){$('ans').textContent='0%';$('why').textContent='Profit per unit is unchanged, so volume has to hold exactly.'}
+  else if(change<0){$('ans').textContent=n;$('why').textContent='of volume can be lost before gross profit falls below last year.'}
+  else{$('ans').textContent='+'+n;$('why').textContent='more volume is needed just to match last year’s gross profit.'}
+};
+ids.forEach(k=>$(k).addEventListener('input',calc));
+const restore=d=>{ids.forEach(k=>{if(d&&d[k])$(k).value=d[k]});calc()};
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>Object.fromEntries(ids.map(k=>[k,$(k).value])));
+calc(); hot?.ready?hot.ready(restore):restore(hot?.data);
+
+/* ---------- Isometric drawings for the project cards ---------- */
+const iso=(id,cubes,ox,oy,u)=>{
+  const P=(x,y,z)=>[ox+(x-y)*u*.866,oy+(x+y)*u*.5-z*u].map(n=>n.toFixed(1)).join();
+  $(id).innerHTML=cubes.map(([x,y,h,w,c])=>{const X=x+w,Y=y+w;
+    return `<g fill="${c}"><path d="M${P(x,Y,0)}L${P(X,Y,0)}L${P(X,Y,h)}L${P(x,Y,h)}Z"/><path d="M${P(X,Y,0)}L${P(X,y,0)}L${P(X,y,h)}L${P(X,Y,h)}Z"/><path d="M${P(x,y,h)}L${P(X,y,h)}L${P(X,Y,h)}L${P(x,Y,h)}Z"/><path fill="#fff" fill-opacity=".28" d="M${P(x,y,h)}L${P(X,y,h)}L${P(X,Y,h)}L${P(x,Y,h)}Z"/><path fill="#000" fill-opacity=".38" d="M${P(X,Y,0)}L${P(X,y,0)}L${P(X,y,h)}L${P(X,Y,h)}Z"/></g>`}).join('');
+};
+// Cash flows shrink as they are discounted; the last block is the terminal value.
+['art-cfa','art-cfa2'].forEach(k=>iso(k,[4.2,3.6,3.1,2.65,2.25,1.9].map((h,i)=>[i*1.25,0,h,1,'#ff9db0']).concat([[7.5,0,5,1,'#5b72ff']]),150,190,40));
+// A two-by-two matrix, one quadrant standing out.
+['art-str','art-str2'].forEach(k=>iso(k,[[0,0,.7],[1,0,1.5],[0,1,3],[1,1,.45]].map(([x,y,h],i)=>[x*2.7,y*2.7,h,2.5,i===2?'#5b72ff':'#ff9db0']),300,130,48));
+document.querySelectorAll('.card').forEach(k=>{
+  if(!matchMedia('(hover:hover)').matches||still.matches)return;
+  const f=k.querySelector('.art');
+  k.addEventListener('pointermove',e=>{const b=k.getBoundingClientRect();f.style.transform=`rotateY(${((e.clientX-b.left)/b.width-.5)*12}deg) rotateX(${(.5-(e.clientY-b.top)/b.height)*10}deg)`});
+  k.addEventListener('pointerleave',()=>f.style.transform='');
+});
+
+/* ---------- Copy buttons, PDF link, CV tilt ---------- */
+const copy=(btn,text)=>$(btn).addEventListener('click',async()=>{
+  const old=$(btn).textContent;
+  try{await navigator.clipboard.writeText(text());$(btn).textContent='Copied'}catch{$(btn).textContent='Copy blocked, select the text'}
+  setTimeout(()=>$(btn).textContent=old,1800);
+});
+copy('copymail',()=>'umutgok70@gmail.com');
+copy('copycv',()=>$('sheet').innerText);
+// The PDF sits beside this page on your own hosting; embedded previews cannot download.
+if(window.top===window.self)$('pdf').hidden=false;
+if(matchMedia('(hover:hover)').matches&&!still.matches){
+  const s=$('sheet'),p=s.parentNode;
+  p.addEventListener('pointermove',e=>{const b=p.getBoundingClientRect();
+    s.style.transform=`rotateY(${((e.clientX-b.left)/b.width-.5)*7}deg) rotateX(${(.5-(e.clientY-b.top)/b.height)*5}deg)`});
+  p.addEventListener('pointerleave',()=>s.style.transform='');
+}
+
+/* ---------- Project files ----------
+   Put the file beside this page and add a line, for example
+   'cfa-challenge':[{name:'Investment presentation',file:'files/cfa-presentation.pdf',note:'PDF, 12 pages'}] */
+const FILES={
+  'fmcg-project':[],
+  'cfa-challenge':[],
+  'strategy-workshop':[]
+};
+document.querySelectorAll('.files').forEach(box=>{
+  const list=FILES[box.dataset.project];
+  if(!list.length){const p=document.createElement('p');p.className='soft';p.textContent='Files for this project will be added here.';box.append(p);return}
+  list.forEach(f=>{const a=document.createElement('a'),n=document.createElement('span');a.href=f.file;a.textContent=f.name;n.className='soft';n.textContent=f.note||'';a.append(n);box.append(a)});
+});
+
+/* ---------- Scroll position as a number: 0 = hero, 1 = about ... ---------- */
+const secs=[...document.querySelectorAll('#home>section')], links=[...document.querySelectorAll('nav a')], wins=[...document.querySelectorAll('#home .win')];
+let target=0,now=0,cur=-1;
+const measure=()=>{
+  const h=innerHeight, away=$('home').hidden;
+  target=wins.reduce((v,w)=>v+Math.min(1,Math.max(0,(h*.92-w.getBoundingClientRect().top)/(h*.6))),0);
+  let k=0; secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<h*.4)k=i});
+  if(away)target=k=3;   // project pages keep the Projects blocks and menu item
+  if(k!==cur){cur=k;
+    links.forEach((a,i)=>{if(i===k-1){a.setAttribute('aria-current','true');const n=a.parentNode;n.scrollTo({left:a.offsetLeft-n.offsetLeft-n.clientWidth/2+a.offsetWidth/2})}else a.removeAttribute('aria-current')})}
+};
+addEventListener('scroll',measure,{passive:true});addEventListener('resize',measure);measure();
+
+/* ---------- Project pages: #fmcg-project, #cfa-challenge, #strategy-workshop ---------- */
+const pages=[...document.querySelectorAll('#detail>article')]; let homeY=0;
+addEventListener('scroll',()=>{if(!$('home').hidden)homeY=scrollY},{passive:true});
+const route=first=>{
+  const id=location.hash.slice(1), page=pages.find(p=>p.id===id), was=$('home').hidden, y=homeY;
+  $('home').hidden=!!page; $('detail').hidden=!page;
+  pages.forEach(p=>p.hidden=p!==page);
+  document.title=page?page.querySelector('h1').textContent+' | Umut Gök':'Umut Gök';
+  if(page){scrollTo({top:0,behavior:'instant'});if(first!==true)page.querySelector('h1').focus({preventScroll:true})}
+  else if(was){const t=id&&$(id);t?t.scrollIntoView({behavior:'instant'}):scrollTo({top:y,behavior:'instant'})}
+  measure();
+};
+addEventListener('hashchange',route);route(true);
+
+/* ---------- 144 blocks, seven arrangements ---------- */
+const scene3d=()=>{
+  const N=144, cv=$('scene');
+  const gl=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+  gl.setPixelRatio(Math.min(devicePixelRatio,2));
+  gl.shadowMap.enabled=true; gl.shadowMap.type=THREE.PCFSoftShadowMap;
+  const sc=new THREE.Scene(), cam=new THREE.PerspectiveCamera(28,1,1,120), g=new THREE.Group(); sc.add(g);
+  sc.add(new THREE.HemisphereLight(0xffffff,0x7a2440,.6));
+  const sun=new THREE.DirectionalLight(0xffffff,.7); sun.position.set(-7,13,9); sun.castShadow=true;
+  sun.shadow.mapSize.set(1024,1024); sun.shadow.radius=4; sun.shadow.bias=-.002; sun.shadow.normalBias=.03;
+  Object.assign(sun.shadow.camera,{left:-9,right:9,top:9,bottom:-9,near:1,far:40}); sc.add(sun);
+  const mesh=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),new THREE.MeshLambertMaterial(),N);
+  mesh.castShadow=mesh.receiveShadow=true; mesh.frustumCulled=false; g.add(mesh);
+
+  // each returns x,y,z, width,height,depth, colour (0..1 rose ramp, 2 = blue)
+  const col=(i,h,c,base=-1.6)=>[(i%12-5.5)*.62,base+h/2,((i/12|0)-5.5)*.62,.54,h,.54,c];
+  const F=[
+    (i,t)=>{const x=i%12,z=i/12|0,h=.5+x*.2+.55*Math.sin(x*.55+z*.45+t)+.45*Math.cos(z*.7-t*.7)+.5;return col(i,Math.max(.2,h),i===43?2:Math.min(1,h/3.6))},
+    i=>{if(i<24){const u=(i+.5)/24;return[-2.6+5.2*u,-.9+Math.sin(u*Math.PI)*2.6,1.4-2.8*u,.16,.16,.16,2]}
+      const k=i-24,b=k%2,j=k>>1,a=j*2.4,r=.27*Math.sqrt(j),h=Math.max(.2,1.7-r*.65+.5*Math.sin(j*1.7));
+      return[(b?2.6:-2.6)+Math.cos(a)*r,-1.8+h/2,(b?-1.4:1.4)+Math.sin(a)*r,.36,h,.36,b?.85:.25]},
+    i=>{const s=(i%12)/3|0;return col(i,.6+s*1.05,s===3?2:.15+s*.35)},
+    i=>{const p=i%12,ch=(i/12|0)%4,s=i/48|0,k=.55+.45*Math.abs(Math.sin(p*1.9+ch)),H=[1.7,.65,.8],y=[0,1.7,2.35][s];
+      return[(p-5.5)*.62,-1.8+(y+H[s]/2)*k,(ch-1.5)*1.15,.48,H[s]*k-.03,.7,[.1,.95,2][s]]},
+    i=>{const x=i%6,y=(i/6|0)%6,z=i/36|0;return[(x-2.5)*.74,(y-2.5)*.74,(z-1.5)*.74,.52,.52,.52,(x+y+z)/13]},
+    i=>{const x=i%9,y=i/9|0,line=x>0&&x<8&&y>0&&y<15&&y%3&&!(y%3===2&&x>5),head=y===1&&x<5&&x>0;
+      return[(x-4)*.42,(7.5-y)*.37,line?.16:0,.42,line?.24:.37,line?.34:.16,head?2:line?.1:1]},
+    i=>{const x=i%16,y=i/16|0,v=Math.abs(x-7.5)*.72,flap=Math.abs((5.6-v)-y)<.62;
+      return[(x-7.5)*.38,(4-y)*.42,flap?.18:0,.38,.42,flap?.42:.2,flap?2:.95]}
+  ];
+  const rot=[[.5,-.62],[.42,-.35],[.4,-.55],[.5,-.6],[.4,-.7],[.06,-.42],[.1,.38]];
+  let A,B,C; const o=new THREE.Object3D(), c=new THREE.Color(), c2=new THREE.Color();
+  const probe=document.createElement('i'); probe.hidden=true; document.body.append(probe);
+  const paint=()=>{[A,B,C]=['--b1','--b2','--b3'].map(v=>{probe.style.color=`var(${v})`;return new THREE.Color(getComputedStyle(probe).color)})};
+  const tint=(out,k)=>k===2?out.copy(C):out.copy(A).lerp(B,Math.max(0,Math.min(1,k)));
+  const ease=t=>t*t*(3-2*t);
+  let W=0,H=0,far=17,wide=false,px=0,py=0,mx=0,my=0;
+  const size=()=>{W=cv.clientWidth;H=cv.clientHeight;wide=innerWidth>=900;gl.setSize(W,H,false);cam.aspect=W/H;
+    far=Math.max(17,9.6/(2*Math.tan(14*Math.PI/180)*cam.aspect));cam.updateProjectionMatrix()};
+  addEventListener('pointermove',e=>{px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5},{passive:true});
+
+  const draw=t=>{
+    const a=Math.min(F.length-1,Math.floor(now)),b=Math.min(F.length-1,a+1),f=now-a;
+    for(let i=0;i<N;i++){
+      const p=F[a](i,t),q=F[b](i,t),d=((i*37)%N)/N,u=ease(Math.min(1,Math.max(0,f*1.6-d*.6))),m=(k)=>p[k]+(q[k]-p[k])*u,arc=Math.sin(u*Math.PI);
+      o.position.set(m(0)*(1+arc*.25),m(1)+arc*(.4+d),m(2)+arc*(d-.5)*4);
+      o.rotation.set(arc*0+u*Math.PI*(b!==a),0,u*Math.PI*(b!==a));
+      o.scale.set(m(3),m(4),m(5)); o.updateMatrix(); mesh.setMatrixAt(i,o.matrix);
+      mesh.setColorAt(i,tint(c,p[6]).lerp(tint(c2,q[6]),u));
+    }
+    mesh.instanceMatrix.needsUpdate=true; mesh.instanceColor.needsUpdate=true;
+    const e=ease(f);
+    g.rotation.x=rot[a][0]+(rot[b][0]-rot[a][0])*e+my*.12;
+    g.rotation.y=rot[a][1]+(rot[b][1]-rot[a][1])*e+mx*.4+(still.matches?0:Math.sin(t*.3)*.07);
+    // The hero sits closer, above and to the right of the headline.
+    const e0=Math.max(0,1-now);
+    cam.position.set(0,0,far-(wide?3.2:0)*e0);
+    cam.setViewOffset(W,H,wide?-W*.17*e0:0,H*(wide?.1:.2)*e0,W,H);
+    gl.render(sc,cam);
+  };
+  let last=0;
+  const tick=ms=>{
+    const dt=Math.min(.05,(ms-last)/1000);last=ms;
+    const k=1-Math.exp(-dt*7); now+=(target-now)*k; if(Math.abs(target-now)<.0005)now=target;
+    mx+=(px-mx)*k;my+=(py-my)*k; draw(ms/1000); requestAnimationFrame(tick);
+  };
+  const calm=()=>{now=Math.round(target);draw(0)};
+  size();paint();
+  new ResizeObserver(()=>{size();if(still.matches)calm()}).observe(cv);
+  const theme=()=>{paint();if(still.matches)calm()};
+  new MutationObserver(theme).observe(root,{attributes:true,attributeFilter:['data-theme']});
+  matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
+  now=target;
+  if(still.matches){calm();addEventListener('scroll',calm,{passive:true})}else requestAnimationFrame(tick);
+};
+try{if(window.THREE)scene3d()}catch(e){$('scene').hidden=true;console.warn('3D scene unavailable',e)}
+}
+</script>
+</body>
+</html>
